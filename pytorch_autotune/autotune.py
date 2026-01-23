@@ -16,7 +16,6 @@ from typing import Optional, Dict, Any, Tuple
 __version__ = "1.0.1"
 __author__ = ""
 
-
 class AutoTune:
     """
     AutoTune: Automatic optimization for 2-4x training speedup.
